@@ -2,11 +2,9 @@
 
 import type React from "react"
 
-import { useEffect, useState } from "react"
-import { fetchPoliticians } from "@/lib/fetchData"
-import { Select, SelectItem } from "@/components/ui/select"
+import { useState } from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-// using native select for locations
+import { Input } from "@/components/ui/input"
 import { Button } from "@/components/ui/button"
 import { Label } from "@/components/ui/label"
 import { Search } from "lucide-react"
@@ -17,17 +15,6 @@ import { ProjectsList } from "@/components/projects-list"
 export default function StatsPage() {
   const [location, setLocation] = useState("")
   const [searchedLocation, setSearchedLocation] = useState("")
-  const [locations, setLocations] = useState<string[]>([])
-
-  useEffect(() => {
-    fetchPoliticians().then(list => {
-      const districts = Array.from(new Set((list || []).map((p: any) => p.district).filter(Boolean)))
-      setLocations(districts.sort())
-      if (districts.length > 0 && !location) {
-        setLocation(districts[0])
-      }
-    })
-  }, [])
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault()
@@ -49,7 +36,7 @@ export default function StatsPage() {
         <Card className="border-border bg-card">
           <CardHeader>
             <CardTitle>Search by Location</CardTitle>
-            <CardDescription>Select a location to view political connections and project data</CardDescription>
+            <CardDescription>Enter a location to view political connections and project data</CardDescription>
           </CardHeader>
           <CardContent>
             <form onSubmit={handleSearch} className="flex flex-col sm:flex-row gap-4">
@@ -57,12 +44,13 @@ export default function StatsPage() {
                 <Label htmlFor="location" className="sr-only">
                   Location
                 </Label>
-                <Select id="location" value={location} onChange={(e) => setLocation(e.target.value)}>
-                  <SelectItem value="">Select a location</SelectItem>
-                  {locations.map((loc) => (
-                    <SelectItem key={loc} value={loc}>{loc}</SelectItem>
-                  ))}
-                </Select>
+                <Input
+                  id="location"
+                  placeholder="Enter city, province, or region..."
+                  value={location}
+                  onChange={(e) => setLocation(e.target.value)}
+                  className="bg-background"
+                />
               </div>
               <Button type="submit" size="lg" className="sm:w-auto">
                 <Search className="w-4 h-4 mr-2" />
