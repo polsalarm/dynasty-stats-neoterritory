@@ -1,0 +1,204 @@
+{
+  "politicians": [
+    {
+      "id": "POL001",
+      "name": "Juan Dela Cruz",
+      "connections": ["POL002", "POL005", "POL008", "POL012", "POL015"],
+      "funding_amount": 8500000,
+      "position": "Mayor",
+      "party": "Liberal Party",
+      "district": "District 1",
+      "years_in_office": 12
+    },
+    {
+      "id": "POL002", 
+      "name": "Maria Santos",
+      "connections": ["POL001", "POL003", "POL007", "POL010"],
+      "funding_amount": 6200000,
+      "position": "Governor",
+      "party": "Nacionalista Party", 
+      "district": "Province A",
+      "years_in_office": 8
+    },
+    {
+      "id": "POL003",
+      "name": "Pedro Rodriguez",
+      "connections": ["POL002", "POL004", "POL006"],
+      "funding_amount": 4100000,
+      "position": "Congressman",
+      "party": "Liberal Party",
+      "district": "District 2", 
+      "years_in_office": 6
+    },
+    {
+      "id": "POL004",
+      "name": "Ana Garcia",
+      "connections": ["POL003", "POL009"],
+      "funding_amount": 2800000,
+      "position": "Vice Mayor",
+      "party": "PDP-Laban",
+      "district": "District 1",
+      "years_in_office": 4
+    },
+    {
+      "id": "POL005",
+      "name": "Carlos Mendoza", 
+      "connections": ["POL001", "POL006", "POL011", "POL013", "POL014", "POL016"],
+      "funding_amount": 9200000,
+      "position": "Senator",
+      "party": "Liberal Party",
+      "district": "National",
+      "years_in_office": 15
+    },
+    {
+      "id": "POL006",
+      "name": "Elena Reyes",
+      "connections": ["POL003", "POL005", "POL007"],
+      "funding_amount": 5500000,
+      "position": "Mayor",
+      "party": "Nacionalista Party",
+      "district": "District 3",
+      "years_in_office": 9
+    },
+    {
+      "id": "POL007",
+      "name": "Roberto Cruz",
+      "connections": ["POL002", "POL006", "POL008", "POL010"],
+      "funding_amount": 7300000,
+      "position": "Governor",
+      "party": "Liberal Party", 
+      "district": "Province B",
+      "years_in_office": 11
+    },
+    {
+      "id": "POL008",
+      "name": "Sofia Herrera",
+      "connections": ["POL001", "POL007"],
+      "funding_amount": 3200000,
+      "position": "Councilor",
+      "party": "PDP-Laban",
+      "district": "District 1",
+      "years_in_office": 3
+    },
+    {
+      "id": "POL009",
+      "name": "Miguel Torres",
+      "connections": ["POL004"],
+      "funding_amount": 1500000,
+      "position": "Barangay Captain",
+      "party": "Independent",
+      "district": "Barangay 12",
+      "years_in_office": 2
+    },
+    {
+      "id": "POL010",
+      "name": "Carmen Flores",
+      "connections": ["POL002", "POL007", "POL011", "POL012"],
+      "funding_amount": 6800000,
+      "position": "Congressman",
+      "party": "Nacionalista Party",
+      "district": "District 4",
+      "years_in_office": 10
+    },
+    {
+      "id": "POL011",
+      "name": "Luis Aguilar",
+      "connections": ["POL005", "POL010", "POL013"],
+      "funding_amount": 5900000,
+      "position": "Mayor",
+      "party": "Liberal Party",
+      "district": "District 5",
+      "years_in_office": 7
+    },
+    {
+      "id": "POL012",
+      "name": "Isabella Morales",
+      "connections": ["POL001", "POL010", "POL015"],
+      "funding_amount": 4700000,
+      "position": "Vice Governor", 
+      "party": "Liberal Party",
+      "district": "Province A",
+      "years_in_office": 5
+    },
+    {
+      "id": "POL013",
+      "name": "Ricardo Valdez",
+      "connections": ["POL005", "POL011", "POL014", "POL016"],
+      "funding_amount": 8100000,
+      "position": "Senator",
+      "party": "Nacionalista Party",
+      "district": "National", 
+      "years_in_office": 13
+    },
+    {
+      "id": "POL014",
+      "name": "Natalia Jimenez",
+      "connections": ["POL005", "POL013"],
+      "funding_amount": 3600000,
+      "position": "Congressman",
+      "party": "Liberal Party",
+      "district": "District 6",
+      "years_in_office": 4
+    },
+    {
+      "id": "POL015",
+      "name": "Alejandro Navarro", 
+      "connections": ["POL001", "POL012", "POL016"],
+      "funding_amount": 5200000,
+      "position": "Mayor",
+      "party": "PDP-Laban",
+      "district": "District 7",
+      "years_in_office": 6
+    },
+    {
+      "id": "POL016",
+      "name": "Patricia Ramos",
+      "connections": ["POL005", "POL013", "POL015"],
+      "funding_amount": 4400000,
+      "position": "Councilor",
+      "party": "Nacionalista Party",
+      "district": "District 5",
+      "years_in_office": 3
+    },
+    {
+      "id": "POL017",
+      "name": "Fernando Castro",
+      "connections": [],
+      "funding_amount": 800000,
+      "position": "Barangay Captain",
+      "party": "Independent",
+      "district": "Barangay 25",
+      "years_in_office": 1
+    },
+    {
+      "id": "POL018",
+      "name": "Diana Peña",
+      "connections": ["POL019"],
+      "funding_amount": 2100000,
+      "position": "Vice Mayor",
+      "party": "Liberal Party", 
+      "district": "District 8",
+      "years_in_office": 3
+    },
+    {
+      "id": "POL019",
+      "name": "Sergio Ortega",
+      "connections": ["POL018", "POL020"],
+      "funding_amount": 3400000,
+      "position": "Mayor",
+      "party": "Liberal Party",
+      "district": "District 8", 
+      "years_in_office": 5
+    },
+    {
+      "id": "POL020",
+      "name": "Valentina Guerrero",
+      "connections": ["POL019"],
+      "funding_amount": 1900000,
+      "position": "Councilor",
+      "party": "PDP-Laban",
+      "district": "District 8",
+      "years_in_office": 2
+    }
+  ]
+}
