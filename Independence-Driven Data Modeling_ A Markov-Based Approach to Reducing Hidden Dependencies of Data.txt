@@ -1,0 +1,125 @@
+﻿Independence-Driven Data Modeling: A Markov-Based Approach to Reducing Hidden Dependencies in Dynastic and Corruption-Prone Systems through Isolating Nodes with Strong Political Network in the Philippines[a][b][c]
+by:
+
+
+Balbarosa, John Andrew
+De Leon, Miryl
+Santander, Josephine
+Yapchulay, Andrei Collin M.
+Dacalan, Paul Henry
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+©2025 NeoTerritory
+All Rights Reserved
+
+
+
+
+INTRODUCTION
+In many datasets, relationships between entities are often shaped by external or inherited factors rather than the entities' own natural properties, leading to what is known as representation bias (Mehrabi et al., 2021). These dependencies can lead to biased interpretations, misinformed decisions, or distorted outcomes that systematically disadvantage certain groups (Mehrabi et al., 2021).
+This paper proposes a probabilistic framework called Adaptive Independence, which aims to model data relationships in a way that minimizes these inherited dependencies. The goal is to create a method for representing entities more fairly—by revealing what outcomes might look like if social or structural biases were not influencing them.
+For instance, an individual's perceived capability or opportunity may appear dependent on their associations such as family, institution, or status rather than personal merit. Similarly, in a workplace setting, employees closer to management might be perceived as more competent or deserving of promotion, even if their performance is no different from others. In data terms, this creates dependent variables that overshadow genuine independence.
+This framework draws inspiration from Markov and probabilistic reasoning, where each state or entity is analyzed based on its own conditional likelihood, independent of inherited bias—a core principle in modern probabilistic machine learning (Murphy, 2022).
+In societies where political dynasties and corruption are prevalent, such as in the Philippines, decisions and opportunities are often influenced by networks of political alliances and family ties rather than merit or fairness—a system reinforced by elite-dominated partisan politics (Teehankee, 2021). This research draws a parallel between such social systems and data dependency: both are shaped by inherited influence that distorts genuine potential.
+Using the perspective of network analysis (Borgatti & Halgin, 2022), the concept of isolating nodes with disproportionate power or connectivity serves as both a metaphorical and analytical step toward understanding how reducing dependency links can promote a more equitable system. By creating models that encourage data independence, this framework symbolically and analytically aims to simulate what governance, resource distribution, or opportunity mapping might look like in a truly unbiased environment.
+The primary objective of this idea is to encourage fairer and more objective analysis by decoupling data from non-essential relationships. Instead of modifying raw information, the model reinterprets it through an independent lens, offering researchers, analysts, and decision-makers a clearer understanding of the true dynamics between entities.
+
+
+STATEMENT OF THE PROBLEM
+In real-world data—especially those that reflect governance, power structures, or public service systems—dependencies between entities often arise from inherited or external influences. These relationships may mask the actual performance, competence, or fairness of individuals or institutions. For instance, positions of authority may appear justified due to lineage or influence, when in reality, such power distribution may not reflect equal opportunity or merit.
+The problem, therefore, lies in how current systems (and the data that represent them) reinforce dependency rather than independence. There is a lack of frameworks that can model or simulate what outcomes might look like if such inherited dependencies were minimized or neutralized. This issue prevents both data scientists and policymakers from understanding the true, unbiased dynamics of a system.
+
+
+OBJECTIVES
+The general objective of this abstract idea is to design a probabilistic model that promotes independence among data entities, inspired by Markov-based reasoning.
+Specifically, it aims to:
+1. Identify and represent dependencies within a dataset that reflect inherited or external influence (e.g., family ties, institutional bias).
+
+2. Develop a conceptual framework that models how entities would behave if such dependencies were reduced or removed.
+
+3. Demonstrate how data independence can be used as an analytical tool to explore fairness in systems affected by corruption or dynastic control.
+
+4. Provide a foundation for future algorithms or policy studies that seek to promote equal opportunity and objective evaluation.
+
+SCOPE AND DELIMITATION
+This concept focuses on the theoretical and analytical modeling of data independence rather than the implementation of a functioning algorithm. It is intended as an abstract framework that can be applied to social, political, or organizational datasets where hidden dependencies influence outcomes.
+The study does not aim to alter real-world governance systems or directly address corruption, but rather to conceptually model what a fair, unbiased distribution of opportunity and decision-making might look like in data form. The use of Markov-based probabilistic reasoning serves only as a guiding principle for representing transitions between dependent and independent states.
+TECH STACK
+The project will begin with a beginner-friendly but scalable technology stack, allowing the team to learn and gradually evolve the system’s complexity over time. The design philosophy emphasizes starting small—using accessible tools and frameworks—while maintaining flexibility for future scaling and enterprise integration.
+Frontend:
+   * JavaScript (JS) — for interactive user interfaces and dynamic data visualization.
+
+   * Framework: Angular — selected for its strong structure, reusability, and scalability, making it suitable for both beginners and large-scale applications as the system grows.
+
+Backend:
+      * Python — chosen for its simplicity, strong data-handling libraries, and integration with data science platforms.
+
+      * Framework: Flask, serving as a minimal and flexible backend to manage requests and connect with data models. This can later be expanded to Django or FastAPI for more robust applications.
+
+Database:
+         * SQLite — used initially for local development and testing due to its simplicity.
+
+         * The database structure can later scale up to PostgreSQL or IBM LinuxONE, providing enterprise-grade security and performance.
+
+
+
+Platform / Environment:
+            * Linux-based systems, with deployment scalability supported through IBM LinuxONE, enabling secure and efficient data operations for advanced stages of development.
+
+Version Control and Collaboration:
+               * GitHub — to manage versioning, collaborative development, and documentation throughout the project lifecycle.
+
+Scalability Philosophy:
+Start simple, learn progressively, and scale responsibly.
+The stack is intentionally designed to be modular and flexible—beginning with Python, Angular, and SQLite, while providing a clear path toward advanced frameworks and enterprise platforms as the team’s expertise expands.
+
+
+FUTURE SCOPE
+As the concept develops, the team plans to extend the framework into a working prototype capable of processing real-world datasets. Future versions may integrate advanced probabilistic models, causal inference, and reinforcement learning for adaptive simulations of political or organizational systems.
+This approach can also be expanded for applications in education, employment, and resource allocation studies, helping identify where bias-driven dependencies occur and how equitable solutions can be modeled.
+
+
+References
+Borgatti, S. P., & Halgin, D. S. (2022). Advances in social network analysis. Annual Review of Sociology, 48, 1–22. https://doi.org/10.1146/annurev-soc-030322-031853
+Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A survey on bias and fairness in machine learning. ACM Computing Surveys (CSUR), 54(6), 1–35. https://doi.org/10.1145/3457607
+Murphy, K. P. (2022). Probabilistic machine learning: An introduction. MIT Press.
+Teehankee, J. C. (2021). The structure of political competition in the Philippines: The persistence of elite-dominated partisan politics. Asian Politics & Policy, 13(2), 200–217. https://doi.org/10.1111/aspp.12586
+
+
+
+
+[a]my feedbacks lang is:
+
+
+1. for intro ayun nga there should be a 2-3 sentences siguro where we can directly compare ano yung gusto natin vs sa whats currently available. This way kasi intro palang clear na what we really wanted to do, what is the gap we are trying to solve. 
+
+
+2. then eto rin pina explain ko sa chat gpt kasi nalit ako, like eto sabi niya "Decide: either (A) general framework with PH as a case study, or (B) PH-specific scope." Ayun medyo misleading di alam saan mag fofocus eh though i know na important both pero parang mas okay if maayos natin to 
+
+
+3. Then eto overall basa ko talaga sakanya, thesis wise, this sounds like data science talagaaaa.
+[b]Pacheck nalang natin kay ma'am hazel guds nayun may AI-driven application namang isa sa atin
+[c]Di ko kaya mag multi taks efficiently nag rereview pa me then ito pa eh AHHAHAHHQHAHHA

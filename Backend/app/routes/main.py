@@ -1,3 +1,24 @@
+@bp.route('/api/political-data-file', methods=['GET'])
+def api_political_data_file():
+    """Serve sample_political_data.json as JSON"""
+    try:
+        json_path = os.path.join(os.path.dirname(__file__), '../../data/sample_political_data.json')
+        with open(json_path, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+        return jsonify(data)
+    except Exception as e:
+        return jsonify({'error': f'Could not read JSON file: {str(e)}'}), 500
+
+@bp.route('/api/independence-modeling-file', methods=['GET'])
+def api_independence_modeling_file():
+    """Serve Markov-based approach text file as plain text"""
+    try:
+        txt_path = os.path.join(os.path.dirname(__file__), '../../Independence-Driven Data Modeling_ A Markov-Based Approach to Reducing Hidden Dependencies of Data.txt')
+        with open(txt_path, 'r', encoding='utf-8') as f:
+            content = f.read()
+        return content, 200, {'Content-Type': 'text/plain; charset=utf-8'}
+    except Exception as e:
+        return jsonify({'error': f'Could not read text file: {str(e)}'}), 500
 """
 Main routes for the Independence-Driven Data Modeling application
 """
