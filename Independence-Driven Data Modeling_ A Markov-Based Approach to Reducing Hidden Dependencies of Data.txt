@@ -10,32 +10,8 @@ Dacalan, Paul Henry
  
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ©2025 NeoTerritory
 All Rights Reserved
-
-
 
 
 INTRODUCTION
@@ -108,18 +84,3 @@ Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K., & Galstyan, A. (2021). A su
 Murphy, K. P. (2022). Probabilistic machine learning: An introduction. MIT Press.
 Teehankee, J. C. (2021). The structure of political competition in the Philippines: The persistence of elite-dominated partisan politics. Asian Politics & Policy, 13(2), 200–217. https://doi.org/10.1111/aspp.12586
 
-
-
-
-[a]my feedbacks lang is:
-
-
-1. for intro ayun nga there should be a 2-3 sentences siguro where we can directly compare ano yung gusto natin vs sa whats currently available. This way kasi intro palang clear na what we really wanted to do, what is the gap we are trying to solve. 
-
-
-2. then eto rin pina explain ko sa chat gpt kasi nalit ako, like eto sabi niya "Decide: either (A) general framework with PH as a case study, or (B) PH-specific scope." Ayun medyo misleading di alam saan mag fofocus eh though i know na important both pero parang mas okay if maayos natin to 
-
-
-3. Then eto overall basa ko talaga sakanya, thesis wise, this sounds like data science talagaaaa.
-[b]Pacheck nalang natin kay ma'am hazel guds nayun may AI-driven application namang isa sa atin
-[c]Di ko kaya mag multi taks efficiently nag rereview pa me then ito pa eh AHHAHAHHQHAHHA
